@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Root structure override to ensure visibility */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100vw !important;
+  min-height: 100vh !important;
+  background-color: #c95555 !important; /* Updated to absolute black for the cyberpunk theme */
+  color: #ffffff !important;
+  overflow-x: hidden;
+}
